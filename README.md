@@ -1,20 +1,35 @@
-# Akib — Developer Portfolio
+# Akib — Personal Portfolio
 
-A clean, responsive developer portfolio built with plain HTML, CSS, and JavaScript. No build step required — just unzip, add your photo, and push to GitHub Pages.
+A clean, responsive developer portfolio built with plain HTML, CSS, and JavaScript.
 
-## Quick Setup
+**Live Website:** [https://akib956070.github.io/Personal-Portfolio/](https://akib956070.github.io/Personal-Portfolio/)
 
-1. **Unzip** this folder into your GitHub repository.
-2. **Add your photo:** Place your image named `akib.jpeg` in the same root folder as `index.html`.
-   - Until `akib.jpeg` is added, the site automatically displays a clean `AK` monogram fallback.
-3. **Push to GitHub:**
-   ```bash
-   git add .
-   git commit -m "Add developer portfolio"
-   git push origin main
-   ```
-4. **Enable GitHub Pages:** Go to your repo **Settings → Pages → Deploy from a branch (`main` / `/root`)**.
+---
 
-## Updating Projects Later
+## Features
 
-Open `index.html` and search for `<!-- HOW TO ADD YOUR OWN PROJECTS LATER -->` to replace the placeholder cards with your live project titles, descriptions, and links.
+- **Responsive Design** — Adapts cleanly across desktop, tablet, and mobile screens.
+- **Dark & Light Mode** — Built-in theme toggle with preference saved in `localStorage`.
+- **Interactive UI** — Smooth scroll-reveal animations, active navigation highlighting, and a hero role typing effect.
+- **Profile Photo Fallback** — Displays `akib.jpeg` when added to the root folder, or an `AK` monogram fallback automatically.
+- **Zero Build Step** — Pure HTML, CSS, and JavaScript ready for instant GitHub Pages deployment.
+
+---
+
+## Built With
+
+- **HTML5** — Semantic structure
+- **CSS3** — Custom properties, Flexbox, Grid, and glassmorphism accents
+- **JavaScript (ES6+)** — Theme persistence, mobile menu, and scroll animations
+
+---
+
+## Project Structure
+
+```text
+Personal-Portfolio/
+├── index.html      # Main page structure and content
+├── styles.css      # Styling, themes, and responsive layout
+├── script.js       # Theme toggle, typing effect, and scroll animations
+├── akib.jpeg       # Profile photo (place in root folder)
+└── README.md       # Project documentation
